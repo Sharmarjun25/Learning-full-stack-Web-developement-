@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function populateDiv(){
+        //document varible will be used here 
+        const a = document.getElementById("firstnumber").value;
+        const b = document.getElementById("secondnumber").value;
+        const element = document.getElementById("finalSum")
+        element.innerHTML = parseInt(a) + parseInt(b);
+        // parse int because in javascript normally it appends string
+
+        //how to access internal value enetered in the box
+
+        console.log(element)
+    }
+     /*async function populateDiv(){
+        //document varible will be used here 
+        const a = document.getElementById("firstnumber").value;
+        const b = document.getElementById("secondnumber").value;
+
+        const response = await fetch()
+        const ans = await response.text();
+
+        const element = document.getElementById("finalSum")
+        element.innerHTML = parseInt(a) + parseInt(b);
+    }
+
+    // homework assignment of javascript
+
+    function populate2div(){
+        const principle = document.getElementById("principle").value
+        const rate = document.getElementById("rate").value
+        const time = document.getElementById("time").value
+        const element2 = document.getElementById("final interest")
+        element2.innerHTML = (parseInt(principle)*parseInt(rate)*parseInt(time))/100
+
+        console.log(element2)
+    }
+
+    // debouncing 
+
+    //function debouncepopulateDiv(){
+        // delay the call to populateDiv untill i ve not been called for 100 ms 
+        /*setTimeout(function()){
+
+        }
+
+        
+    }
+   function debouncepopulateDiv(){
+    setTimeout(function(){
+        catche.memory(100,23456);
+    })
+    
+   }*/
+</script>
+<body>
+    <input oninput= populatedDiv() id="firstnumber" type="text" placeholder="First number">
+    <br>
+    <br>
+    <input  id="secondnumber" placeholder="Second number">
+    <br>
+    <br>
+    <button onclick="populateDiv()">Calculate Sum</button>
+    <br>
+    <br>
+    <div id="finalSum"></div>
+</body>
+</html>
