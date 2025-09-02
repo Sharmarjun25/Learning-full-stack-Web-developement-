@@ -55,9 +55,19 @@
    function debouncepopulateDiv(){
     setTimeout(function(){
         catche.memory(100,23456);
-    })
-    
-   }*/
+    })*/
+    // how do ypu cancel a clock ?
+    // clear timeout
+    let timeout;
+    function debouncepopulateDiv(){
+        clearTimeout(timeout);
+        setTimeout(function(){
+            populateDiv()
+        }),1000; // 1 second
+
+        
+    }
+   
 </script>
 <body>
     <input oninput= populatedDiv() id="firstnumber" type="text" placeholder="First number">
